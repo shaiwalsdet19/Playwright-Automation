@@ -1,0 +1,52 @@
+import { test, expect } from '@playwright/test';
+
+test('test', async ({ page }) => {
+  await page.goto('https://mobile8.qa.darwinbox.io/user/login');
+  await page.getByRole('textbox', { name: 'Email / Emp ID' }).click();
+  await page.locator('#UserLogin_username').fill('AWD02');
+  await page.getByRole('textbox', { name: 'Password' }).click();
+  await page.locator('#UserLogin_password').fill('Db@1');
+  await page.getByRole('button', { name: 'SIGN IN' }).click();
+  await page.locator('.all-apps-icon > svg').click();
+  // await page.getByRole('link', { name: 'Time Management' }).click();
+  // await page.getByRole('link', { name: 'Leave' }).click();
+  await page.goto('https://mobile8.qa.darwinbox.io/ms/time/718718/leaves/balance');
+  //await page.getByText('History', { exact: true }).click();
+  await page.goto('https://mobile8.qa.darwinbox.io/ms/time/718718/leaves/history');
+  //await page.getByText('!.1.Hourly Leave (4 Hours) Pending').click();
+  //await page.getByRole('button').nth(4).click();
+  await page.locator('').click(); //request button Xpath
+  await page.locator('').click(); //leave button Xpath
+  await page.locator('div:nth-child(3) > .items-wrapper > div > .menu-label-wrapper').first().click();
+  await page.locator('div').filter({ hasText: /^Select Leave Type$/ }).click();
+  await page.getByText('Application Matrix', { exact: true }).click();
+  await page.getByRole('textbox', { name: 'From' }).click();
+  await page.getByText('25').click();
+  await page.getByRole('textbox', { name: 'To' }).click();
+  await page.getByText('27').nth(2).click();
+  await page.locator('.arrow-icon > svg').click();
+  await page.locator('.dropdown > .ng-untouched > dbx-ds-form-field > .hydrated > .hydrated > #main-wrapper > .aside-wrapper > div > .toggle-icon > svg').first().click();
+  await page.getByText('First Half').click();
+  await page.getByText('Full Day').first().click();
+  await page.getByText('Second Half').click();
+  await page.getByText('Full Day').click();
+  await page.getByText('Full Day').click();
+  await page.getByText('Select Leave Reason').click();
+  await page.getByText('Flexi Holiday reason').click();
+  await page.getByRole('textbox', { name: 'Enter Details Here' }).click();
+  await page.getByRole('textbox', { name: 'Enter Details Here' }).fill('web test automation');
+  await page.getByRole('textbox', { name: 'Enter here' }).click();
+  await page.getByRole('textbox', { name: 'Enter here' }).fill('full form');
+  await page.locator('dbx-ds-radio-item').filter({ hasText: 'Yes' }).getByRole('radio').check();
+  await page.getByRole('checkbox').check();
+  await page.getByRole('button', { name: 'Submit' }).click();
+  await page.getByText('Holidays List').click();
+  await page.getByText('History', { exact: true }).click();
+  await page.locator('ui-history-card').filter({ hasText: '2026.05.24 - 2026.05.27' }).locator('img').click();
+  await page.locator('.arrow-icon').first().click();
+  await page.locator('div:nth-child(7) > dbx-ds-accordion-wrapper > .hydrated > .main-wrapper > .header-wrapper > .arrow-icon > svg').click();
+  await page.getByRole('button').nth(4).click();
+  await page.getByText('- 2026.05.27 Application Matrix (3 Days) Pending').click();
+  await page.getByRole('button', { name: 'Revoke' }).click();
+  await page.getByRole('button', { name: 'Confirm' }).click();
+});
