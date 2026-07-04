@@ -20,3 +20,9 @@ console.log(UserPrafile);
 console.log(user_profile);
 console.log(USERNAME);
 console.log(USER_NAME);
+
+//camelCase (standard for JS variables and functions)
+//PascalCase (often used for class names)
+//snake_case (common in other programming languages, but less common in JavaScript)
+//UPPERCASE (often used for constants)
+//SCREAMING_SNAKE_CASE (also often used for constants)

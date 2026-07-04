@@ -1,4 +1,4 @@
-console.log(c);
+console.log(c); // This will cause a ReferenceError because variables declared with const are not hoisted in the same way as var.
 console.log("Hei");
 
 

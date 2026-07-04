@@ -57,12 +57,12 @@ console.log("Exponential 2E10:", exp3);    // 20000000000
 
 
 // --------------------------------------------------------
-// 3. NUMERIC SEPARATORS (ES2021+)
+// 3. NUMERIC SEPARATORS (ES2021+) 
 // --------------------------------------------------------
 
-let million = 1_000_000;
-let binarySep = 0b1010_0001;
-let hexSep = 0xFF_FF;
+let million = 1_000_000; // underscores for readability
+let binarySep = 0b1010_0001; // binary with separator for readability
+let hexSep = 0xFF_FF; // hexadecimal with separator for readability
 
 console.log("Separator 1_000_000:", million);      // 1000000
 console.log("Separator 0b1010_0001:", binarySep);  // 161
@@ -98,9 +98,9 @@ console.log("-1 / 0:", -1 / 0);               // -Infinity
 console.log("typeof Infinity:", typeof Infinity); // "number"
 
 // -Infinity
-console.log("-Infinity:", -Infinity);
+console.log("-Infinity:", -Infinity); // -Infinity
 
-// NaN (Not a Number) - result of invalid math
+// NaN (Not a Number) - result of invalid numeric operations
 console.log("NaN:", NaN);                     // NaN
 console.log("0 / 0:", 0 / 0);                 // NaN
 console.log("'hello' * 2:", "hello" * 2);     // NaN
@@ -118,8 +118,8 @@ console.log("MAX_VALUE:", Number.MAX_VALUE);             // ~1.79e308
 console.log("MIN_VALUE:", Number.MIN_VALUE);             // ~5e-324
 console.log("MAX_SAFE_INTEGER:", Number.MAX_SAFE_INTEGER); // 9007199254740991
 console.log("MIN_SAFE_INTEGER:", Number.MIN_SAFE_INTEGER); // -9007199254740991
-console.log("POSITIVE_INFINITY:", Number.POSITIVE_INFINITY);
-console.log("NEGATIVE_INFINITY:", Number.NEGATIVE_INFINITY);
+console.log("POSITIVE_INFINITY:", Number.POSITIVE_INFINITY); // Infinity
+console.log("NEGATIVE_INFINITY:", Number.NEGATIVE_INFINITY); // -Infinity
 console.log("NaN property:", Number.NaN);
 console.log("EPSILON:", Number.EPSILON);                 // smallest diff between 2 numbers
 

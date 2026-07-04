@@ -10,5 +10,5 @@ let undefinedValue; // This variable is declared but not assigned, so it has the
 console.log(typeof age);
 console.log(typeof pi);
 console.log(typeof isStudent);
-console.log(typeof nullValue);
-console.log(typeof undefinedValue);
+console.log(typeof nullValue); // This will print "object" due to a historical quirk in JavaScript, even though null is not actually an object.
+console.log(typeof undefinedValue); // This will print "undefined" since the variable is declared but not assigned a value.
